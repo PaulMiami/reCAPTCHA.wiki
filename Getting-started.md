@@ -1,6 +1,6 @@
 # Getting started
 ## Get an API key
-First you need to get an API key from google at [http://www.google.com/recaptcha/admin](http://www.google.com/recaptcha/admin) and you can refer to [https://developers.google.com/recaptcha/intro](https://developers.google.com/recaptcha/intro) for more documentation about reCAPTCHA.
+First you need to get an API key from google at [https://www.google.com/recaptcha/admin](http://www.google.com/recaptcha/admin) and you can refer to [https://developers.google.com/recaptcha/intro](https://developers.google.com/recaptcha/intro) for more documentation about reCAPTCHA.
 
 ## Install the package
 Using the [package manager console](https://docs.nuget.org/consume/package-manager-console) in visual studio run **"Install-Package PaulMiami.AspNetCore.Mvc.Recaptcha -Pre"**  
