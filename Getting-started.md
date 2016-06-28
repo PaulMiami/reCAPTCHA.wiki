@@ -29,7 +29,7 @@ and run "dotnet restore" in the console.
         });
     }
 ```
-The "SiteKey" and "SecretKey" are required (you get those from [your google admin console](http://www.google.com/recaptcha/admin))  
+The "SiteKey" and "SecretKey" are required (you get those from [your google admin console](https://www.google.com/recaptcha/admin))  
 For development I recommend that you use the [user secrets configuration extension](https://docs.asp.net/en/latest/security/app-secrets.html) to store those setting to avoid commiting them to source control.
 
 ## Using the control
