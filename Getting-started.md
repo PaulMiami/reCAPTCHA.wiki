@@ -43,9 +43,15 @@ Then you can just add the TagHelper to place the reCAPTCHA control
 ```
 and in your script section
 ```html
+    <script src="~/lib/jquery/dist/jquery.js"></script>
+    <script src="~/lib/jquery-validation/dist/jquery.validate.js"></script>
+    <script src="~/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.js"></script>
     <recaptcha-script/>
 ```
-The TagHelper "recaptcha-script" is required, it adds the script reference for the control.
+The TagHelper "recaptcha-script" is required, it adds the script reference for the control, out of the box it integrated with jquery validation and need to be place just after those scripts. You can disable jquery validation if you want to like this:
+```html
+    <recaptcha-script jquery-validation="false" />
+```
 
 ## Example
 Look at [https://github.com/PaulMiami/reCAPTCHA/tree/master/sample/TestWebApp](https://github.com/PaulMiami/reCAPTCHA/tree/master/sample/TestWebApp) for a simple example.
