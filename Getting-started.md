@@ -3,13 +3,13 @@
 First you need to get an API key from google at [https://www.google.com/recaptcha/admin](http://www.google.com/recaptcha/admin) and you can refer to [https://developers.google.com/recaptcha/intro](https://developers.google.com/recaptcha/intro) for more documentation about reCAPTCHA.
 
 ## Install the package
-Using the [package manager console](https://docs.nuget.org/consume/package-manager-console) in visual studio run **"Install-Package PaulMiami.AspNetCore.Mvc.Recaptcha -Pre"**  
+Using the [package manager console](https://docs.nuget.org/consume/package-manager-console) in visual studio run **"Install-Package PaulMiami.AspNetCore.Mvc.Recaptcha"**  
 **or**   
 By adding the package directly to your ["project.json"](https://docs.microsoft.com/en-us/dotnet/articles/core/deploying/reducing-dependencies) file:
 ```json
     "dependencies": {
         ...
-        "PaulMiami.AspNetCore.Mvc.Recaptcha": "1.0.0-beta1"
+        "PaulMiami.AspNetCore.Mvc.Recaptcha": "1.0.0"
         ...
      }
 ```
