@@ -16,7 +16,7 @@ By adding the package directly to your ["project.json"](https://docs.microsoft.c
 and run "dotnet restore" in the console.
 
 ## Configure the service
- In your ["Startup"](https://docs.asp.net/en/latest/fundamentals/startup.html) class add the "RecaptchaService" in the ["ConfigurationServices"](https://docs.asp.net/en/latest/fundamentals/startup.html#the-configureservices-method) method:  
+ In your ["Startup"](https://docs.asp.net/en/latest/fundamentals/startup.html) class add the "RecaptchaService" in the ["ConfigureServices"](https://docs.asp.net/en/latest/fundamentals/startup.html#the-configureservices-method) method:  
 ```csharp
     public void ConfigureServices(IServiceCollection services)
     {
