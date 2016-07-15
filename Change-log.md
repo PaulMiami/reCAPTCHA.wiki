@@ -4,3 +4,5 @@
 The server validation is no longer always returning bad request 400 for a error types. If the error is due to the recaptcha response being missing or invalid, the ModelState is set to invalid and any other error return a bad request 400.
 ### 1.0.2
 Added some missing error handling
+### 1.1.0
+Added localization support
