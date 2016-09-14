@@ -6,3 +6,5 @@ The server validation is no longer always returning bad request 400 for a error 
 Added some missing error handling
 ### 1.1.0
 Added localization support
+### 1.1.1
+Updated MVC dependency to version 1.0.1 [Microsoft Security Advisory 3181759](https://github.com/aspnet/Mvc/issues/5271)
