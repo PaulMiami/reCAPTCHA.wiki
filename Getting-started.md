@@ -9,7 +9,7 @@ By adding the package directly to your ["project.json"](https://docs.microsoft.c
 ```json
     "dependencies": {
         ...
-        "PaulMiami.AspNetCore.Mvc.Recaptcha": "1.0.2"
+        "PaulMiami.AspNetCore.Mvc.Recaptcha": "1.1.1"
         ...
      }
 ```
