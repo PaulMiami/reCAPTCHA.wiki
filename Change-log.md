@@ -8,3 +8,6 @@ Added some missing error handling
 Added localization support
 ### 1.1.1
 Updated MVC dependency to version 1.0.1 [Microsoft Security Advisory 3181759](https://github.com/aspnet/Mvc/issues/5271)
+### 1.2.0
+Added an option to disable the recaptcha service (thanks @skorunka)  
+Fixed [issue with not being able the change the validation message](https://github.com/PaulMiami/reCAPTCHA/issues/8)
