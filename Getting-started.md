@@ -54,7 +54,7 @@ The TagHelper "recaptcha-script" is required, it adds the script reference for t
 ```
 
 ## Validating the reCaptcha response in your controller
-Simple apply the "ValidateRecaptcha" attribute on your action and check if the "ModelState" is valid.
+Apply the "ValidateRecaptcha" attribute on your action and check if the "ModelState" is valid.
 ```csharp
 [ValidateRecaptcha]
 [HttpPost]
