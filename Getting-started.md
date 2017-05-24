@@ -53,5 +53,21 @@ The TagHelper "recaptcha-script" is required, it adds the script reference for t
     <recaptcha-script jquery-validation="false" />
 ```
 
+## Validating the reCaptcha response in your controller
+Simple apply the "ValidateRecaptcha" attribute on your action and check if the "ModelState" is valid.
+```csharp
+[ValidateRecaptcha]
+[HttpPost]
+public IActionResult Index(YourViewModel viewModel)
+{
+    if (ModelState.IsValid)
+    {
+        return new OkResult();
+    }
+
+    return View();
+}
+```
+
 ## Example
 Look at [https://github.com/PaulMiami/reCAPTCHA/tree/master/sample/TestWebApp](https://github.com/PaulMiami/reCAPTCHA/tree/master/sample/TestWebApp) for a simple example.
