@@ -11,3 +11,5 @@ Updated MVC dependency to version 1.0.1 [Microsoft Security Advisory 3181759](ht
 ### 1.2.0
 Added an option to disable the recaptcha service (thanks @skorunka)  
 Fixed [issue with not being able the change the validation message](https://github.com/PaulMiami/reCAPTCHA/issues/8)
+### 1.2.1
+Fixed [issue](https://github.com/PaulMiami/reCAPTCHA/issues/17)
